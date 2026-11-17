@@ -2,12 +2,6 @@
 
 ###
 
-<div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://count.getloli.com/@:sixtysixx?theme=original-new&padding=6&scale=1&align=center&pixelated=1&darkmode=auto"  />
-</div>
-
-###
-
 <br clear="both">
 
 <div data-importer="music" align="center">
