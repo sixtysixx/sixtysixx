@@ -1,8 +1,3 @@
-<h2 data-importer="text" align="center">Take care of yourself <3</h2>
-
-###
-
-<br clear="both">
 
 <div data-importer="music" align="center">
   <a href="https://open.spotify.com/user/z53z2f4nleacg6wxpbk0a9jqt">
@@ -12,6 +7,6 @@
 
 ###
 
-<p data-importer="text" align="center">ily :3</p>
+<p data-importer="text" align="center">:3</p>
 
 ###
